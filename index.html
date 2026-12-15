@@ -1,74 +1,10 @@
-<!doctype html>
-<html lang="ru">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#201b29">
-<title>Уборть — После звонка</title>
-<link rel="preload" href="assets/cover.webp" as="image">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<svg width="0" height="0" aria-hidden="true" style="position:absolute">
-<defs>
-<filter id="ink" x="-10%" y="-10%" width="120%" height="120%">
-<feTurbulence type="fractalNoise" baseFrequency=".34" numOctaves="3" result="n" />
-<feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G" result="d"/>
-<feColorMatrix in="n" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 12 0 0 0 -2.55"/>
-<feComposite in="d" operator="in"/>
-</filter>
-</defs>
-</svg>
-<main id="home">
-<div id="leaves"></div>
-<div class="opening">
-<h1 aria-label="Уборть. После звонка">
-<svg class="logo" viewBox="0 0 586 195" aria-hidden="true">
-<g fill="currentColor" filter="url(#ink)" fill-rule="evenodd">
-<path d="M1 22L74 17 58 24 83 99 104 20 89 16 132 10 119 21 80 145Q66 188 38 181Q23 178 26 156L42 141Q36 174 52 166Q60 161 66 138L19 28Z"/>
-<path d="M136 22L219 18 221 64 207 31 171 33 170 81 Q227 66 224 116Q224 161 172 158L123 161 138 153 140 30 127 25ZM170 89L169 150Q194 152 193 112Q193 84 170 89"/>
-<path d="M286 10Q338 9 336 87Q334 164 280 164Q229 164 231 87Q232 11 286 10ZM285 19Q266 17 265 86Q263 155 281 155Q301 155 302 86Q304 20 285 19"/>
-<path d="M340 17L385 14Q435 10 434 57Q433 104 382 103L381 150 397 159 333 157 349 150 351 23ZM384 23L382 94Q402 98 403 56Q404 19 384 23"/>
-<path d="M439 15L527 19 526 68 513 30 496 28 493 154 505 163 447 160 460 154 463 27 449 27 435 61Z" transform="translate(22 0) scale(.919 1)"/>
-<path d="M503 19L559 22 544 28 543 78Q593 74 588 125Q586 167 538 165L496 163 511 156 513 29ZM543 87L541 157Q559 160 560 122Q562 87 543 87" transform="translate(-6)"/>
-</g></svg>
-<span class="subtitle">После звонка<svg viewBox="0 0 300 18"><path fill="currentColor" d="M1 15Q100 -3 298 4Q179 4 51 15L83 9Z M70 17Q120 9 246 7Q162 8 70 17"/></svg></span>
-</h1>
-<nav id="menu">
-<button class="strip primary" data-i="pen" id="start">Новая игра</button>
-<button class="strip" data-i="save" id="saves">Сохранения</button>
-<button class="strip" data-i="people" id="cast">Персонажи</button>
-<button class="strip" data-i="gear" id="settings">Настройки</button>
-</nav>
-</div>
-<footer><span data-i="pin">Лельчицы, Беларусь</span><button id="info" aria-label="Об игре и предупреждения">16+</button></footer>
-</main>
-<main id="play" hidden>
-<div id="previous"></div>
-<div id="scene"></div>
-<div id="air"></div>
-<div id="actors"></div>
-<div id="artifact" hidden></div>
-<div id="chapter"></div>
-<section id="paper" class="grid">
-<div id="name"></div>
-<div id="note"></div>
-<div id="line" aria-live="polite"><span id="words"></span></div>
-<div id="options"></div>
-<div id="actions">
-<button data-i="back" title="Назад (←)" id="back">Назад</button>
-<button data-i="book" id="log">История</button>
-<button data-i="play" id="auto" aria-pressed="false" title="Авточтение (A)">Авто</button>
-<button data-i="save" id="slot">Сохранить</button>
-<button data-i="gear" id="prefs">Настройки</button>
-<button data-i="home" id="exit">Меню</button>
-<button id="go">Далее</button>
-</div>
-</section>
-<div id="shock" hidden aria-hidden="true"></div>
-</main>
-<aside><button id="hide" hidden aria-label="Скрыть интерфейс" title="Скрыть интерфейс (H)" data-i="eye"></button><button id="album" aria-label="Альбом Паши" title="Альбом Паши" data-i="album"></button><button id="sound" aria-label="Звук"></button><button id="full" aria-label="Во весь экран" data-i="full"></button></aside>
-<dialog class="grid" id="popup" aria-labelledby="heading"><header><h2 id="heading"></h2><button id="close" data-i="cross" aria-label="Закрыть"></button></header><div id="body"></div></dialog>
-<div id="toast" role="status" hidden></div>
-<script src="story.js"></script><script src="direction.js"></script><script src="sound.js"></script><script src="game.js"></script>
-</body></html>
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Лельчицы • Десять лет назад</title><link rel="stylesheet" href="style.css">
+<body><div id="world"><div id="back"></div><div id="actors"></div><div id="air"></div></div>
+<main id="home"><small>БЕЛАРУСЬ　 /　 МАЙ 2016</small><h1>Лельчицы</h1><em>Десять лет назад</em><p>Когда-то ты мечтал поскорее повзрослеть.<br>Теперь ты мечтаешь вернуться.</p>
+<button onclick="start()" class="primary">Новая игра　 →</button><button id="resume" onclick="restore(0)">Продолжить</button>
+<nav id="menu"></nav><small>ТОМ I　 •　 ОБЩАЯ ФОТОГРАФИЯ　 /　 1.1.1</small></main>
+<section id="play" hidden><div id="hit" onclick="advance(true)"></div><header><button id="clock" onclick="panel('Дневник')"></button><button onclick="panel('Меню')">Меню ☰</button></header>
+<button id="find"></button><div id="sheet" onclick="advance(true)"><strong id="who"></strong><div id="line"></div><i>▾</i></div><footer id="bar"></footer></section>
+<dialog id="modal"><button class="close" onclick="closePanel()">×</button><h2 id="heading"></h2><div id="inside"></div></dialog><div id="toast"></div>
+<script src="story.js"></script><script src="sound.js"></script><script src="ambience.js"></script><script src="engine.js"></script></body></html>
+
